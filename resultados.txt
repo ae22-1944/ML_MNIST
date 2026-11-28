@@ -1,0 +1,36 @@
+Precisión en prueba: 0.9749 (97.49%)
+Pérdida en prueba:   0.0950
+
+Muestras aleatorias del test (índice, real, predicho):
+  idx= 4506  real=2  predicho=2
+  idx= 4012  real=4  predicho=4
+  idx= 3657  real=6  predicho=6
+  idx= 2286  real=6  predicho=6
+  idx= 1679  real=4  predicho=4
+  idx= 8935  real=9  predicho=9
+  idx= 1424  real=1  predicho=1
+  idx= 9674  real=1  predicho=1
+  idx= 6912  real=2  predicho=2
+  idx=  520  real=8  predicho=8
+  idx=  488  real=9  predicho=9
+  idx= 1535  real=0  predicho=0
+  idx= 3582  real=1  predicho=1
+  idx= 3811  real=2  predicho=2
+  idx= 8279  real=8  predicho=8
+  idx= 9863  real=8  predicho=8
+  idx=  434  real=9  predicho=9
+  idx= 9195  real=6  predicho=6
+  idx= 3257  real=2  predicho=2
+  idx= 8928  real=9  predicho=9
+
+Matriz de confusión (filas = real, columnas = predicho):
+[[ 965    1    2    0    2    2    5    2    1    0]
+ [   0 1119    2    1    0    0    4    1    8    0]
+ [   3    1 1006    1    0    1    2    7   11    0]
+ [   1    1    5  979    0    8    0    5   10    1]
+ [   1    1    5    0  957    1    5    2    4    6]
+ [   2    2    0    6    1  870    3    0    7    1]
+ [   2    1    2    1    3    6  942    0    1    0]
+ [   0    1    9    2    0    0    0 1009    4    3]
+ [   1    0    3    3    1    7    2    2  954    1]
+ [   3    2    1    2    9    8    2   11   23  948]]
